@@ -1,97 +1,60 @@
 ---
 title: "Introduction"
-description: "Welcome to the new home for your documentation"
+description: "Convert natural language job descriptions to canonical titles or boolean search strings"
 ---
 
-## Setting up
+## What is the Normalize API?
 
-Get your documentation site up and running in minutes.
+The Normalize API converts natural language job descriptions into structured data you can use in recruitment tools, ATS systems, and job boards.
 
 <Card
-  title="Start here"
+  title="Quickstart"
   icon="rocket"
   href="/quickstart"
   horizontal
 >
-  Follow our three step quickstart guide.
+  Get started with your first API call in minutes.
 </Card>
 
-## Make it yours
-
-Design a docs site that looks great and empowers your users.
+## Key features
 
 <Columns cols={2}>
   <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
+    title="Canonicalize"
+    icon="check-double"
+    href="/api-reference/endpoint/canonicalize"
   >
-    Edit your docs locally and preview them in real time.
+    Parse job descriptions and return the best matching canonical title.
   </Card>
   <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
+    title="Booleanize"
+    icon="magnifying-glass"
+    href="/api-reference/endpoint/booleanize"
   >
-    Customize the design and colors of your site to match your brand.
-  </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
+    Convert descriptions into boolean search strings (OR/AND/NOT).
   </Card>
   <Card
-    title="API documentation"
+    title="Bulk processing"
+    icon="file-csv"
+    href="/api-reference/endpoint/bulk-canonicalize"
+  >
+    Process CSV files asynchronously for large-scale normalization.
+  </Card>
+  <Card
+    title="API reference"
     icon="terminal"
     href="/api-reference/introduction"
   >
-    Auto-generate API documentation from OpenAPI specifications.
+    Full endpoint documentation with request/response schemas.
   </Card>
 </Columns>
 
-## Create beautiful pages
+## Authentication
 
-Everything you need to create world-class documentation.
+All endpoints require a Bearer API key. Pass it in the `Authorization` header:
 
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
-  >
-    Add sample code to demonstrate how to use your product.
-  </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
+```
+Authorization: Bearer <your-api-key>
+```
 
-## Need inspiration?
-
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+Get your API key from the [dashboard](https://trynormalize.com).
